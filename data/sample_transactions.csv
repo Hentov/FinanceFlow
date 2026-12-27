@@ -1,0 +1,305 @@
+date,description,category,type,amount
+2026-01-01,Monthly salary,Salary,income,1800.00
+2026-01-01,Supermarket,Food,expense,26.31
+2026-01-02,Apartment rent,Housing,expense,550.00
+2026-01-03,Monthly transit pass,Transport,expense,25.00
+2026-01-03,Farmers market,Food,expense,19.45
+2026-01-03,Taxi ride,Transport,expense,9.80
+2026-01-05,Music subscription,Entertainment,expense,6.99
+2026-01-06,Gym membership,Health,expense,29.00
+2026-01-07,Farmers market,Food,expense,21.46
+2026-01-07,Restaurant dinner,Dining,expense,44.80
+2026-01-08,Supermarket,Food,expense,28.42
+2026-01-09,Lunch out,Dining,expense,13.67
+2026-01-10,Electricity bill,Utilities,expense,84.18
+2026-01-12,Water bill,Utilities,expense,12.20
+2026-01-13,Cinema,Entertainment,expense,8.79
+2026-01-14,Lunch out,Dining,expense,10.38
+2026-01-15,Internet and phone,Utilities,expense,24.99
+2026-01-17,Supermarket,Food,expense,49.69
+2026-01-18,Farmers market,Food,expense,16.71
+2026-01-19,Home supplies,Shopping,expense,16.73
+2026-01-20,Bookstore,Shopping,expense,27.59
+2026-01-22,Supermarket,Food,expense,56.07
+2026-01-24,Cinema,Entertainment,expense,12.59
+2026-01-25,Restaurant dinner,Dining,expense,40.56
+2026-01-25,Pharmacy,Health,expense,12.37
+2026-01-28,Train ticket,Transport,expense,14.16
+2026-02-01,Monthly salary,Salary,income,1800.00
+2026-02-02,Apartment rent,Housing,expense,550.00
+2026-02-03,Monthly transit pass,Transport,expense,25.00
+2026-02-03,Farmers market,Food,expense,19.75
+2026-02-05,Music subscription,Entertainment,expense,6.99
+2026-02-05,Train ticket,Transport,expense,12.97
+2026-02-05,Pharmacy,Health,expense,19.80
+2026-02-06,Gym membership,Health,expense,29.00
+2026-02-07,Coffee shop,Dining,expense,6.28
+2026-02-08,Restaurant dinner,Dining,expense,41.01
+2026-02-10,Electricity bill,Utilities,expense,90.99
+2026-02-11,Freelance project,Freelance,income,432.25
+2026-02-12,Water bill,Utilities,expense,15.04
+2026-02-12,Bakery,Food,expense,4.26
+2026-02-13,Coffee shop,Dining,expense,4.34
+2026-02-13,Video game,Entertainment,expense,25.86
+2026-02-15,Internet and phone,Utilities,expense,24.99
+2026-02-15,Supermarket,Food,expense,39.45
+2026-02-16,Bookstore,Shopping,expense,10.91
+2026-02-18,Supermarket,Food,expense,55.54
+2026-02-19,Restaurant dinner,Dining,expense,42.54
+2026-02-19,Video game,Entertainment,expense,27.85
+2026-02-23,Bakery,Food,expense,8.62
+2026-02-23,Farmers market,Food,expense,18.91
+2026-02-24,Taxi ride,Transport,expense,11.61
+2026-02-27,Farmers market,Food,expense,15.84
+2026-02-27,Coffee shop,Dining,expense,6.84
+2026-03-01,Monthly salary,Salary,income,1800.00
+2026-03-02,Apartment rent,Housing,expense,550.00
+2026-03-02,Clothing store,Shopping,expense,39.45
+2026-03-03,Monthly transit pass,Transport,expense,25.00
+2026-03-03,Bookstore,Shopping,expense,10.80
+2026-03-05,Music subscription,Entertainment,expense,6.99
+2026-03-05,Taxi ride,Transport,expense,9.74
+2026-03-06,Gym membership,Health,expense,29.00
+2026-03-10,Electricity bill,Utilities,expense,88.76
+2026-03-11,Farmers market,Food,expense,11.78
+2026-03-12,Water bill,Utilities,expense,15.38
+2026-03-12,Cinema,Entertainment,expense,16.79
+2026-03-13,Bakery,Food,expense,6.58
+2026-03-15,Internet and phone,Utilities,expense,24.99
+2026-03-15,Restaurant dinner,Dining,expense,18.09
+2026-03-17,Bakery,Food,expense,4.51
+2026-03-18,Taxi ride,Transport,expense,15.53
+2026-03-20,Taxi ride,Transport,expense,9.24
+2026-03-21,Supermarket,Food,expense,412.80
+2026-03-24,Farmers market,Food,expense,11.83
+2026-03-24,Lunch out,Dining,expense,9.84
+2026-03-25,Farmers market,Food,expense,14.27
+2026-03-25,Lunch out,Dining,expense,9.25
+2026-03-25,Pharmacy,Health,expense,17.72
+2026-03-28,Farmers market,Food,expense,25.08
+2026-03-28,Restaurant dinner,Dining,expense,35.51
+2026-04-01,Monthly salary,Salary,income,1800.00
+2026-04-01,Restaurant dinner,Dining,expense,19.99
+2026-04-02,Apartment rent,Housing,expense,550.00
+2026-04-02,Lunch out,Dining,expense,9.60
+2026-04-02,Video game,Entertainment,expense,35.20
+2026-04-03,Monthly transit pass,Transport,expense,25.00
+2026-04-04,Video game,Entertainment,expense,16.82
+2026-04-05,Music subscription,Entertainment,expense,6.99
+2026-04-06,Gym membership,Health,expense,29.00
+2026-04-07,Farmers market,Food,expense,21.41
+2026-04-07,Coffee shop,Dining,expense,5.70
+2026-04-07,Train ticket,Transport,expense,10.41
+2026-04-08,Supermarket,Food,expense,24.95
+2026-04-08,Lunch out,Dining,expense,9.95
+2026-04-08,Train ticket,Transport,expense,20.77
+2026-04-08,Clothing store,Shopping,expense,36.50
+2026-04-08,Pharmacy,Health,expense,25.24
+2026-04-10,Electricity bill,Utilities,expense,39.51
+2026-04-12,Freelance project,Freelance,income,192.37
+2026-04-12,Water bill,Utilities,expense,16.40
+2026-04-12,Train ticket,Transport,expense,15.35
+2026-04-15,Internet and phone,Utilities,expense,24.99
+2026-04-15,Bookstore,Shopping,expense,11.94
+2026-04-17,Bakery,Food,expense,5.71
+2026-04-18,Supermarket,Food,expense,56.74
+2026-04-19,Supermarket,Food,expense,47.48
+2026-04-22,Bakery,Food,expense,6.90
+2026-04-28,Farmers market,Food,expense,19.71
+2026-04-28,Restaurant dinner,Dining,expense,27.25
+2026-05-01,Monthly salary,Salary,income,1800.00
+2026-05-02,Apartment rent,Housing,expense,550.00
+2026-05-02,Taxi ride,Transport,expense,15.61
+2026-05-03,Monthly transit pass,Transport,expense,25.00
+2026-05-03,Cinema,Entertainment,expense,13.95
+2026-05-04,Home supplies,Shopping,expense,42.96
+2026-05-05,Music subscription,Entertainment,expense,6.99
+2026-05-06,Gym membership,Health,expense,29.00
+2026-05-06,Supermarket,Food,expense,39.43
+2026-05-07,Coffee shop,Dining,expense,7.84
+2026-05-09,Bakery,Food,expense,8.56
+2026-05-10,Electricity bill,Utilities,expense,47.23
+2026-05-11,Freelance project,Freelance,income,296.23
+2026-05-12,Water bill,Utilities,expense,16.40
+2026-05-14,Supermarket,Food,expense,44.34
+2026-05-14,Coffee shop,Dining,expense,6.48
+2026-05-15,Internet and phone,Utilities,expense,24.99
+2026-05-16,Lunch out,Dining,expense,9.08
+2026-05-18,Farmers market,Food,expense,23.38
+2026-05-19,Taxi ride,Transport,expense,10.77
+2026-05-20,Pharmacy,Health,expense,7.80
+2026-05-24,Taxi ride,Transport,expense,9.14
+2026-05-25,Supermarket,Food,expense,61.04
+2026-05-26,Lunch out,Dining,expense,11.89
+2026-05-28,Supermarket,Food,expense,40.45
+2026-06-01,Monthly salary,Salary,income,1800.00
+2026-06-01,Supermarket,Food,expense,43.08
+2026-06-02,Apartment rent,Housing,expense,550.00
+2026-06-03,Monthly transit pass,Transport,expense,25.00
+2026-06-03,Clothing store,Shopping,expense,63.06
+2026-06-04,Farmers market,Food,expense,11.17
+2026-06-05,Music subscription,Entertainment,expense,6.99
+2026-06-06,Gym membership,Health,expense,29.00
+2026-06-07,Bakery,Food,expense,7.02
+2026-06-07,Concert ticket,Entertainment,expense,42.19
+2026-06-08,Bakery,Food,expense,4.59
+2026-06-08,Restaurant dinner,Dining,expense,28.35
+2026-06-09,Taxi ride,Transport,expense,7.15
+2026-06-10,Electricity bill,Utilities,expense,43.15
+2026-06-10,Lunch out,Dining,expense,12.28
+2026-06-11,Bakery,Food,expense,8.57
+2026-06-12,Water bill,Utilities,expense,16.52
+2026-06-15,Internet and phone,Utilities,expense,24.99
+2026-06-15,Restaurant dinner,Dining,expense,41.34
+2026-06-16,Bookstore,Shopping,expense,14.27
+2026-06-17,Supermarket,Food,expense,34.20
+2026-06-17,Lunch out,Dining,expense,8.05
+2026-06-17,Dentist treatment,Health,expense,340.00
+2026-06-20,Concert ticket,Entertainment,expense,30.27
+2026-06-22,Supermarket,Food,expense,51.69
+2026-06-22,Train ticket,Transport,expense,10.55
+2026-06-24,Taxi ride,Transport,expense,11.53
+2026-07-01,Monthly salary,Salary,income,1950.00
+2026-07-01,Farmers market,Food,expense,11.79
+2026-07-02,Apartment rent,Housing,expense,550.00
+2026-07-03,Monthly transit pass,Transport,expense,25.00
+2026-07-05,Music subscription,Entertainment,expense,6.99
+2026-07-05,Farmers market,Food,expense,18.73
+2026-07-05,Bakery,Food,expense,3.25
+2026-07-06,Gym membership,Health,expense,29.00
+2026-07-06,Cinema,Entertainment,expense,15.37
+2026-07-06,Home supplies,Shopping,expense,37.56
+2026-07-09,Farmers market,Food,expense,12.59
+2026-07-10,Electricity bill,Utilities,expense,30.88
+2026-07-12,Water bill,Utilities,expense,14.67
+2026-07-12,Restaurant dinner,Dining,expense,23.88
+2026-07-15,Internet and phone,Utilities,expense,24.99
+2026-07-18,Bakery,Food,expense,7.23
+2026-07-19,Bakery,Food,expense,6.32
+2026-07-22,Restaurant dinner,Dining,expense,20.88
+2026-07-24,Lunch out,Dining,expense,9.08
+2026-07-26,Taxi ride,Transport,expense,14.11
+2026-07-26,Concert ticket,Entertainment,expense,48.27
+2026-07-28,Lunch out,Dining,expense,10.84
+2026-07-28,Pharmacy,Health,expense,16.36
+2026-08-01,Monthly salary,Salary,income,1950.00
+2026-08-01,Supermarket,Food,expense,52.36
+2026-08-02,Apartment rent,Housing,expense,550.00
+2026-08-02,Train ticket,Transport,expense,19.63
+2026-08-03,Monthly transit pass,Transport,expense,25.00
+2026-08-04,Restaurant dinner,Dining,expense,34.70
+2026-08-05,Music subscription,Entertainment,expense,6.99
+2026-08-06,Gym membership,Health,expense,29.00
+2026-08-09,Supermarket,Food,expense,30.21
+2026-08-10,Electricity bill,Utilities,expense,39.21
+2026-08-11,Bakery,Food,expense,4.67
+2026-08-11,Farmers market,Food,expense,25.03
+2026-08-12,Water bill,Utilities,expense,14.44
+2026-08-13,Freelance project,Freelance,income,419.47
+2026-08-13,Restaurant dinner,Dining,expense,43.19
+2026-08-14,Home supplies,Shopping,expense,12.45
+2026-08-15,Internet and phone,Utilities,expense,24.99
+2026-08-17,Farmers market,Food,expense,16.39
+2026-08-19,New laptop,Shopping,expense,1249.00
+2026-08-20,Coffee shop,Dining,expense,7.92
+2026-08-24,Coffee shop,Dining,expense,6.93
+2026-08-25,Supermarket,Food,expense,34.84
+2026-08-26,Video game,Entertainment,expense,31.15
+2026-09-01,Monthly salary,Salary,income,1950.00
+2026-09-02,Apartment rent,Housing,expense,550.00
+2026-09-03,Monthly transit pass,Transport,expense,25.00
+2026-09-03,Video game,Entertainment,expense,23.51
+2026-09-05,Music subscription,Entertainment,expense,6.99
+2026-09-06,Gym membership,Health,expense,29.00
+2026-09-07,Coffee shop,Dining,expense,5.15
+2026-09-10,Electricity bill,Utilities,expense,36.60
+2026-09-10,Farmers market,Food,expense,18.11
+2026-09-10,Farmers market,Food,expense,18.87
+2026-09-12,Water bill,Utilities,expense,14.51
+2026-09-14,Farmers market,Food,expense,15.22
+2026-09-14,Supermarket,Food,expense,52.59
+2026-09-15,Internet and phone,Utilities,expense,24.99
+2026-09-15,Coffee shop,Dining,expense,5.21
+2026-09-20,Supermarket,Food,expense,48.18
+2026-09-20,Lunch out,Dining,expense,12.58
+2026-09-22,Bakery,Food,expense,7.49
+2026-09-22,Clothing store,Shopping,expense,43.63
+2026-09-26,Train ticket,Transport,expense,22.52
+2026-09-27,Lunch out,Dining,expense,8.00
+2026-09-27,Clothing store,Shopping,expense,82.12
+2026-10-01,Monthly salary,Salary,income,1950.00
+2026-10-02,Apartment rent,Housing,expense,550.00
+2026-10-02,Coffee shop,Dining,expense,5.79
+2026-10-03,Monthly transit pass,Transport,expense,25.00
+2026-10-05,Music subscription,Entertainment,expense,6.99
+2026-10-06,Gym membership,Health,expense,29.00
+2026-10-06,Train ticket,Transport,expense,20.15
+2026-10-07,Farmers market,Food,expense,21.49
+2026-10-08,Bookstore,Shopping,expense,14.77
+2026-10-08,Emergency taxi ride,Transport,expense,185.50
+2026-10-09,Video game,Entertainment,expense,37.97
+2026-10-10,Electricity bill,Utilities,expense,34.90
+2026-10-12,Freelance project,Freelance,income,158.06
+2026-10-12,Water bill,Utilities,expense,15.80
+2026-10-14,Bakery,Food,expense,8.32
+2026-10-15,Internet and phone,Utilities,expense,24.99
+2026-10-15,Restaurant dinner,Dining,expense,21.73
+2026-10-15,Train ticket,Transport,expense,12.89
+2026-10-16,Bakery,Food,expense,5.40
+2026-10-18,Pharmacy,Health,expense,7.77
+2026-10-20,Lunch out,Dining,expense,10.22
+2026-10-20,Coffee shop,Dining,expense,7.08
+2026-10-21,Supermarket,Food,expense,53.63
+2026-10-22,Coffee shop,Dining,expense,5.66
+2026-10-23,Clothing store,Shopping,expense,42.14
+2026-10-25,Supermarket,Food,expense,41.56
+2026-10-26,Supermarket,Food,expense,66.07
+2026-10-27,Train ticket,Transport,expense,22.60
+2026-11-01,Monthly salary,Salary,income,1950.00
+2026-11-02,Apartment rent,Housing,expense,550.00
+2026-11-02,Clothing store,Shopping,expense,40.61
+2026-11-03,Monthly transit pass,Transport,expense,25.00
+2026-11-05,Music subscription,Entertainment,expense,6.99
+2026-11-06,Gym membership,Health,expense,29.00
+2026-11-07,Home supplies,Shopping,expense,25.91
+2026-11-08,Lunch out,Dining,expense,11.42
+2026-11-09,Pharmacy,Health,expense,22.54
+2026-11-10,Electricity bill,Utilities,expense,85.82
+2026-11-10,Bakery,Food,expense,7.52
+2026-11-11,Coffee shop,Dining,expense,6.34
+2026-11-12,Freelance project,Freelance,income,226.32
+2026-11-12,Water bill,Utilities,expense,17.65
+2026-11-13,Bakery,Food,expense,8.43
+2026-11-13,Farmers market,Food,expense,17.63
+2026-11-14,Bakery,Food,expense,4.99
+2026-11-14,Bakery,Food,expense,3.37
+2026-11-14,Coffee shop,Dining,expense,5.43
+2026-11-15,Internet and phone,Utilities,expense,24.99
+2026-11-19,Video game,Entertainment,expense,34.89
+2026-11-20,Taxi ride,Transport,expense,11.34
+2026-11-21,Cinema,Entertainment,expense,12.29
+2026-11-23,Farmers market,Food,expense,10.31
+2026-11-24,Lunch out,Dining,expense,13.14
+2026-11-27,Taxi ride,Transport,expense,10.67
+2026-12-01,Monthly salary,Salary,income,1950.00
+2026-12-01,Bakery,Food,expense,7.49
+2026-12-02,Apartment rent,Housing,expense,550.00
+2026-12-03,Monthly transit pass,Transport,expense,25.00
+2026-12-04,Lunch out,Dining,expense,11.95
+2026-12-04,Train ticket,Transport,expense,17.68
+2026-12-05,Music subscription,Entertainment,expense,6.99
+2026-12-05,Farmers market,Food,expense,13.82
+2026-12-06,Gym membership,Health,expense,29.00
+2026-12-06,Coffee shop,Dining,expense,6.03
+2026-12-07,Supermarket,Food,expense,60.60
+2026-12-10,Electricity bill,Utilities,expense,89.96
+2026-12-12,Water bill,Utilities,expense,14.02
+2026-12-12,Supermarket,Food,expense,32.31
+2026-12-13,Concert ticket,Entertainment,expense,48.54
+2026-12-15,Internet and phone,Utilities,expense,24.99
+2026-12-15,Restaurant dinner,Dining,expense,37.59
+2026-12-19,Clothing store,Shopping,expense,66.44
+2026-12-22,Video game,Entertainment,expense,42.24
+2026-12-23,Lunch out,Dining,expense,8.80
+2026-12-25,Supermarket,Food,expense,66.04
+2026-12-25,Supermarket,Food,expense,23.43

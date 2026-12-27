@@ -1,0 +1,6 @@
+date,description,category,type,amount
+2026-01-01,Salary,Salary,income,1800.00
+2026-01-05,Supermarket,Food,expense,
+2026-01-08,Bus pass,Transport,expense,abc
+2026-01-10,Cinema,,expense,12.00
+not-a-date,Bakery,Food,expense,4.50
