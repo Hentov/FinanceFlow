@@ -31,9 +31,27 @@ def total_expenses(df):
 def net_cash_flow(df):
     return total_income(df) - total_expenses(df)
 
+def spending_by_category(df):
+    expenses = df[df["type"] == "expense"]
+    return expenses.groupby("category")["amount"].sum().sort_values(ascending=False)
+
+def monthly_summary(df):
+    month = df["date"].dt.to_period("M")
+    total = df.groupby([month,"type"])["amount"].sum()
+    return total.unstack(fill_value = 0)
+
+def largest_expenses(df, n=5):
+    expenses = df[df["type"] == "expense"]
+    return expenses.nlargest(n,"amount")
+
+def unusual_expenses(df, multiplier = 5):
+    expenses = df[df["type"] == "expense"]
+    typical = expenses.groupby("category")["amount"].transform("median")
+    return expenses[expenses["amount"] > typical * multiplier]
+
+def category_percentages(df):
+    return (spending_by_category(df)/total_expenses(df)*100).round(1)
+    
 
 df = load_transactions("data/sample_transactions.csv")
-print("Total Income:" , total_income(df))
-print("Total Expenses:" , total_expenses(df))
-print("Net cash flow:" , net_cash_flow(df))
-print("Total transactions: ", len(df))
+print(category_percentages(df))
