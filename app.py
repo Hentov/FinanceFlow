@@ -1,8 +1,16 @@
 from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 from src.analytics import total_income, total_expenses,net_cash_flow, load_transactions
 from src.analytics import spending_by_category, largest_expenses,unusual_expenses, monthly_summary
 
 app = FastAPI()
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173"],
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 @app.get("/health")
 def health():
@@ -47,3 +55,5 @@ def transactions():
     df = load_transactions("data/sample_transactions.csv")
     df["date"] = df["date"].astype(str)
     return df.to_dict(orient="records")
+
+
