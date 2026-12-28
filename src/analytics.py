@@ -53,5 +53,7 @@ def category_percentages(df):
     return (spending_by_category(df)/total_expenses(df)*100).round(1)
     
 
-df = load_transactions("data/sample_transactions.csv")
-print(category_percentages(df))
+if __name__ == "__main__":
+
+    df = load_transactions("data/sample_transactions.csv")
+    print(category_percentages(df))
