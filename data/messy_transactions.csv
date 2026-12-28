@@ -4,3 +4,5 @@ date,description,category,type,amount
 2026-01-08,Bus pass,Transport,expense,abc
 2026-01-10,Cinema,,expense,12.00
 not-a-date,Bakery,Food,expense,4.50
+2026-01-12,Refund,Food,Income,15.00
+2026-01-14,Mystery,Food,banana,20.00

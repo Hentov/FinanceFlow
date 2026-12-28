@@ -13,7 +13,14 @@ def load_transactions(path):
 
     df = df.dropna(subset=["amount", "date"])
     df["category"] = df["category"].fillna("unknown")
+
+    df["type"] = df["type"].str.strip().str.lower()
+    df = df[df["type"].isin(["income", "expense"])]
+
     return df
 
+
+
+
 df = load_transactions("data/messy_transactions.csv")
-print(df.isna().sum())
+print(df)
