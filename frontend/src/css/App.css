@@ -1,0 +1,29 @@
+.layout{
+    display: flex;
+
+    min-height: 100vh;
+}
+.sidebar{
+    width: 200px;
+    flex-shrink: 0;
+    background-color: #293f6e;
+    color: #B9C5DB;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.content{
+    flex: 1;
+    background-color: #F1F4F8;
+    padding: 28px;
+}
+.sidebar-title{
+    margin: 0;
+    font-size: 24px;
+    color: white;
+}
+.sidebar-text{
+    margin: 0;
+    font-size: 14px;
+}
