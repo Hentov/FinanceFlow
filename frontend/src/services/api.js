@@ -7,3 +7,12 @@ export async function getSummary() {
   }
   return response.json();
 }
+
+
+export async function getMonthly() {
+  const response = await fetch(`${BASE_URL}/monthly`);
+  if (!response.ok) {
+    throw new Error("Cant open monthly");
+  }
+  return response.json();
+}

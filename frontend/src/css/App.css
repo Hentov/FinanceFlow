@@ -17,6 +17,7 @@
     flex: 1;
     background-color: #F1F4F8;
     padding: 28px;
+    min-width: 0;
 }
 .sidebar-title{
     margin: 0;

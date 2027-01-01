@@ -1,26 +1,25 @@
 import { useEffect, useState } from "react";
-import { getSummary } from "./services/api";
+import { getMonthly, getSummary } from "./services/api";
+
 import StatCard from "./components/StatCard";
+import MonthlyChart from "./components/MonthlyChart";
+
 import "./css/App.css"
 import "./css/StatCard.css"
-
-function formatMoney(number){
- return number.toLocaleString("en-US", {
-  minimumFractionDigits: 2,
-  maximumFractionDigits: 2,
-})
-}
+import { formatMoney } from "../utils/formatMoney";
 
 function App() {
 
   const [summary, setSummary] = useState(null);
   const [error, setError] = useState(null);
+  const [monthly, setMonthly] = useState(null);
 
 
   useEffect(() => {
     async function load() {
       try {
         setSummary(await getSummary());
+        setMonthly(await getMonthly());
       } catch (err) {
         setError(err.message);
       }
@@ -29,7 +28,7 @@ function App() {
   }, [])
 
   if (error) return <p>{error}</p>;
-  if (!summary) return <p>Loading...</p>;
+  if (!summary || !monthly) return <p>Loading...</p>;
 
   return (<>
 <div className="layout">
@@ -42,7 +41,8 @@ function App() {
       <StatCard label = "Transactions" value = {summary.transactions}/>
   </aside>
   <main className="content">
-      <p>Charts go here</p>
+      <h2>Monthly cash flow</h2>
+      <MonthlyChart data = {monthly}/>
   </main>
 </div>
 
